@@ -1,0 +1,45 @@
+users:
+  - id: 1
+    username: "user1"
+    email: "user1@example.com"
+    password: "password123"
+    api_key: "api_key_001"
+    profile:
+      first_name: "John"
+      last_name: "Doe"
+      age: 25
+      city: "Jakarta"
+    
+  - id: 2
+    username: "user2"
+    email: "user2@example.com"
+    password: "password456"
+    api_key: "api_key_002"
+    profile:
+      first_name: "Jane"
+      last_name: "Smith"
+      age: 30
+      city: "Bandung"
+    
+  - id: 3
+    username: "user3"
+    email: "user3@example.com"
+    password: "password789"
+    api_key: "api_key_003"
+    profile:
+      first_name: "Bob"
+      last_name: "Wilson"
+      age: 28
+      city: "Surabaya"
+
+endpoints:
+  base_url: "https://jsonplaceholder.typicode.com"
+  login: "/auth/login"
+  users: "/users"
+  posts: "/posts"
+  comments: "/comments"
+
+test_config:
+  delay_min: 1
+  delay_max: 3
+  timeout: 30

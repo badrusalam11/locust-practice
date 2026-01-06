@@ -1,0 +1,428 @@
+[2026-01-06 05:51:12,871] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.36.2 (locust-cloud 1.20.6)
+[2026-01-06 05:51:12,873] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 05:51:18,113] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 05:53:14,943] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089
+[2026-01-06 05:53:14,951] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:54:36,554] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 05:54:40,957] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089
+[2026-01-06 05:54:40,965] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:56:36,372] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 05:56:40,494] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089
+[2026-01-06 05:56:40,501] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:56:43,415] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 05:56:48,750] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 30 seconds
+[2026-01-06 05:56:48,750] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:56:48,752] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-01-06 05:56:48,752] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 1} (1 total users)
+[2026-01-06 05:56:49,549] DESKTOP-TV8RHN2/ERROR/locust.user.task: between.<locals>.<lambda>() missing 1 required positional argument: 'instance'
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 353, in run
+    self.wait()
+    ~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 451, in wait
+    self._sleep(self.wait_time())
+                ~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 426, in wait_time
+    return self.user.wait_time()
+           ~~~~~~~~~~~~~~~~~~~^^
+TypeError: between.<locals>.<lambda>() missing 1 required positional argument: 'instance'
+
+[2026-01-06 05:57:18,507] DESKTOP-TV8RHN2/INFO/locust.main: --run-time limit reached, shutting down
+[2026-01-06 05:57:18,508] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 1)
+[2026-01-06 05:57:22,226] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089
+[2026-01-06 05:57:22,234] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:57:24,334] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 05:57:48,647] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089
+[2026-01-06 05:57:48,655] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:58:36,422] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 05:58:37,843] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089
+[2026-01-06 05:58:37,851] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.17.0
+[2026-01-06 05:58:48,919] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:00:38,098] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:00:38,099] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:00:40,738] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:00:41,423] DESKTOP-TV8RHN2/ERROR/locust.user.task: In order to use a with-block for requests, you must also pass catch_response=True
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 362, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 395, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 512, in execute_task
+    task(self.user)
+    ~~~~^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 65, in get_user_profile
+    with self.client.get(
+         ~~~~~~~~~~~~~~~^
+        f"{self.endpoints['users']}/{user_id}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        name="Get User Profile",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        headers={"Authorization": f"Bearer {self.user_data['api_key']}"}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\clients.py", line 396, in __enter__
+    raise LocustError("In order to use a with-block for requests, you must also pass catch_response=True")
+locust.exception.LocustError: In order to use a with-block for requests, you must also pass catch_response=True
+
+[2026-01-06 06:00:42,658] DESKTOP-TV8RHN2/ERROR/locust.user.task: In order to use a with-block for requests, you must also pass catch_response=True
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 362, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 395, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 512, in execute_task
+    task(self.user)
+    ~~~~^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 65, in get_user_profile
+    with self.client.get(
+         ~~~~~~~~~~~~~~~^
+        f"{self.endpoints['users']}/{user_id}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        name="Get User Profile",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        headers={"Authorization": f"Bearer {self.user_data['api_key']}"}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\clients.py", line 396, in __enter__
+    raise LocustError("In order to use a with-block for requests, you must also pass catch_response=True")
+locust.exception.LocustError: In order to use a with-block for requests, you must also pass catch_response=True
+
+[2026-01-06 06:00:42,765] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:00:42,866] DESKTOP-TV8RHN2/ERROR/locust.user.task: In order to use a with-block for requests, you must also pass catch_response=True
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 362, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 395, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 512, in execute_task
+    task(self.user)
+    ~~~~^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 98, in create_post
+    with self.client.post(
+         ~~~~~~~~~~~~~~~~^
+        self.endpoints['posts'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        json=post_data,
+        ^^^^^^^^^^^^^^^
+        name="Create Post"
+        ^^^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\clients.py", line 396, in __enter__
+    raise LocustError("In order to use a with-block for requests, you must also pass catch_response=True")
+locust.exception.LocustError: In order to use a with-block for requests, you must also pass catch_response=True
+
+[2026-01-06 06:00:43,719] DESKTOP-TV8RHN2/ERROR/locust.user.task: In order to use a with-block for requests, you must also pass catch_response=True
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 362, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 395, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 512, in execute_task
+    task(self.user)
+    ~~~~^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 78, in get_posts
+    with self.client.get(
+         ~~~~~~~~~~~~~~~^
+        self.endpoints['posts'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        params={"userId": self.user_data['id']},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        name="Get User Posts"
+        ^^^^^^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\clients.py", line 396, in __enter__
+    raise LocustError("In order to use a with-block for requests, you must also pass catch_response=True")
+locust.exception.LocustError: In order to use a with-block for requests, you must also pass catch_response=True
+
+[2026-01-06 06:00:44,371] DESKTOP-TV8RHN2/ERROR/locust.user.task: In order to use a with-block for requests, you must also pass catch_response=True
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 362, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 395, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\task.py", line 512, in execute_task
+    task(self.user)
+    ~~~~^^^^^^^^^^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 122, in update_profile
+    with self.client.put(
+         ~~~~~~~~~~~~~~~^
+        f"{self.endpoints['users']}/{self.user_data['id']}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        json=updated_profile,
+        ^^^^^^^^^^^^^^^^^^^^^
+        name="Update Profile"
+        ^^^^^^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\clients.py", line 396, in __enter__
+    raise LocustError("In order to use a with-block for requests, you must also pass catch_response=True")
+locust.exception.LocustError: In order to use a with-block for requests, you must also pass catch_response=True
+
+[2026-01-06 06:01:02,485] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 1)
+[2026-01-06 06:02:02,315] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.36.2 (locust-cloud 1.20.6)
+[2026-01-06 06:02:02,316] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 10 seconds
+[2026-01-06 06:02:02,318] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-01-06 06:02:02,318] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 1} (1 total users)
+[2026-01-06 06:02:04,289] DESKTOP-TV8RHN2/ERROR/locust.user.task: between.<locals>.<lambda>() missing 1 required positional argument: 'instance'
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\AppData\Local\Programs\Python\Python313\Lib\site-packages\locust\user\task.py", line 346, in run
+    self.wait()
+    ~~~~~~~~~^^
+  File "C:\Users\Windows PC\AppData\Local\Programs\Python\Python313\Lib\site-packages\locust\user\task.py", line 442, in wait
+    self._sleep(self.wait_time())
+                ~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\AppData\Local\Programs\Python\Python313\Lib\site-packages\locust\user\task.py", line 421, in wait_time
+    return self.user.wait_time()
+           ~~~~~~~~~~~~~~~~~~~^^
+TypeError: between.<locals>.<lambda>() missing 1 required positional argument: 'instance'
+
+[2026-01-06 06:02:11,997] DESKTOP-TV8RHN2/INFO/locust.main: --run-time limit reached, shutting down
+[2026-01-06 06:02:12,136] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 1)
+[2026-01-06 06:02:40,991] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.36.2 (locust-cloud 1.20.6)
+[2026-01-06 06:02:40,992] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 15 seconds
+[2026-01-06 06:02:40,993] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-01-06 06:02:40,994] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 1} (1 total users)
+[2026-01-06 06:02:55,647] DESKTOP-TV8RHN2/INFO/locust.main: --run-time limit reached, shutting down
+[2026-01-06 06:02:55,781] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:03:39,787] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:03:39,788] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:03:56,494] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:03:58,496] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:04:31,211] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:04:33,240] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:05:03,811] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:05:53,203] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:05:53,204] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:06:00,238] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:06:02,241] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:06:02,654] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:07:30,514] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:07:30,515] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:07:33,361] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:07:35,372] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:08:06,056] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:12:39,422] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.36.2 (locust-cloud 1.20.6)
+[2026-01-06 06:12:39,423] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 10 seconds
+[2026-01-06 06:12:39,425] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:12:41,430] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:12:49,080] DESKTOP-TV8RHN2/INFO/locust.main: --run-time limit reached, shutting down
+[2026-01-06 06:12:49,210] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:13:28,007] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:13:28,008] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:13:40,360] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:13:40,362] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:13:41,379] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:13:41,381] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:13:42,378] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:13:42,379] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:13:42,383] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:13:42,385] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:13:53,443] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:13:58,235] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:13:58,236] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:14:00,967] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:14:00,968] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:01,978] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:01,980] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:02,978] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:14:02,978] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:02,980] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:02,981] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:03,759] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:14:26,147] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:14:26,148] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 15 seconds
+[2026-01-06 06:14:26,150] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-01-06 06:14:26,150] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 1} (1 total users)
+[2026-01-06 06:14:26,151] DESKTOP-TV8RHN2/ERROR/locust.user.users: name '_data_reader_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\venv\Lib\site-packages\locust\user\users.py", line 160, in run
+    self.on_start()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\locustfile.py", line 20, in on_start
+    self.data_reader = get_data_reader()
+                       ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Windows PC\Documents\projects\locust-practice\utils\data_reader.py", line 73, in get_data_reader
+    if _data_reader_instance is None:
+       ^^^^^^^^^^^^^^^^^^^^^
+NameError: name '_data_reader_instance' is not defined. Did you mean: 'a_reader_instance'?
+
+[2026-01-06 06:14:28,861] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:14:48,173] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.36.2 (locust-cloud 1.20.6)
+[2026-01-06 06:14:48,174] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 10 seconds
+[2026-01-06 06:14:48,176] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:14:50,129] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:14:50,130] DESKTOP-TV8RHN2/INFO/locust.main: Run time limit set to 15 seconds
+[2026-01-06 06:14:50,132] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-01-06 06:14:50,132] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 1} (1 total users)
+[2026-01-06 06:14:50,181] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:14:50,442] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:14:52,704] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:14:52,705] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:14:55,298] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:14:57,308] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:14:57,844] DESKTOP-TV8RHN2/INFO/locust.main: --run-time limit reached, shutting down
+[2026-01-06 06:14:57,979] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:15:19,709] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
+[2026-01-06 06:17:03,541] DESKTOP-TV8RHN2/INFO/locust.main: Starting Locust 2.43.0
+[2026-01-06 06:17:03,542] DESKTOP-TV8RHN2/INFO/locust.main: Starting web interface at http://127.0.0.1:8089, press enter to open your default browser.
+[2026-01-06 06:17:14,005] DESKTOP-TV8RHN2/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+[2026-01-06 06:17:16,004] DESKTOP-TV8RHN2/INFO/locust.runners: All users spawned: {"ApiUser": 3} (3 total users)
+[2026-01-06 06:17:17,671] DESKTOP-TV8RHN2/INFO/locust.main: Shutting down (exit code 0)
